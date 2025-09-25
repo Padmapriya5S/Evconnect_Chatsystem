@@ -1,0 +1,82 @@
+/* src/styles/chat.css */
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937; /* gray-800 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563; /* gray-600 */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280; /* gray-500 */
+}
+
+/* Chat container */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  max-height: 400px;
+  overflow-y: auto;
+  gap: 8px;
+  padding: 8px;
+  background-color: #111827; /* gray-900 */
+  border-radius: 12px;
+}
+
+/* Message bubbles */
+.message {
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 75%;
+  word-wrap: break-word;
+  background-color: #374151; /* gray-700 */
+  color: #f9fafb; /* text-white */
+}
+
+.message.self {
+  background-color: #2563eb; /* blue-500 */
+  align-self: flex-end;
+}
+
+.message.other {
+  background-color: #4b5563; /* gray-600 */
+  align-self: flex-start;
+}
+
+/* Input container */
+.input-container {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #4b5563; /* gray-600 */
+  background-color: #1f2937; /* gray-800 */
+  color: #f9fafb;
+}
+
+.input-container button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background-color: #3b82f6; /* blue-500 */
+  color: #f9fafb;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.input-container button:hover {
+  background-color: #2563eb; /* darker blue on hover */
+}
